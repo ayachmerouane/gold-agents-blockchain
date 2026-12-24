@@ -810,5 +810,21 @@
         "head": "000d1d2d0cc91ee8c2bfadd7c9f3f7f0b5c25a30506aee076e7a27c2faf89a4c"
       }
     ]
+  },
+  {
+    "anchored_at": "2026-12-24T07:43:50+00:00",
+    "network": "sepolia",
+    "chain_id": 11155111,
+    "tx_hash": "0x0e923ea72758b7522269e8e840a2cc776f99733bb7cf807419ea0096552c9fdc",
+    "block_number": 12401617,
+    "sender": "0x9Ed35Fdbb7a34A632a821301DD3c94B64Ffefb2B",
+    "digest": "c3bb3eab8c0dcdd92286e2c1d8efc25b9b06ddbe8da9494d15031a4ac93c9d6c",
+    "ledgers": [
+      {
+        "file": "outputs/ledger/live/agents_live.jsonl",
+        "blocks": 40,
+        "head": "0009a549c2fda75d25ef51edeeba5804f408ea382e10038c95a11495ca42d785"
+      }
+    ]
   }
 ]
